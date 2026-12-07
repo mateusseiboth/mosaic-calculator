@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Calculadora
+Name[en]=Calculator
+Comment=Calculadora
+Comment[en]=Calculator
+Exec=mosaic-calculator
+Icon=/usr/share/mosaic/qml/Mosaic/Controls/icons/calculator.svg
+Categories=Utility;Calculator;
